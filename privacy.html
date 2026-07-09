@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Auto Post Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <h1>Privacy Policy</h1>
+  <p>Auto Post Tool</p>
+</header>
+<div class="wrap">
+  <p class="updated">Last updated: July 10, 2026</p>
+
+  <p><strong>Auto Post Tool</strong> ("the App") is a personal, self-hosted automation tool
+  operated by an individual. The App publishes the operator's own videos to the operator's own
+  social media accounts (including YouTube and TikTok) on a schedule, and posts template replies
+  to comments received on those accounts. This policy explains what data the App accesses and how
+  it is handled.</p>
+
+  <h2>1. Who operates the App</h2>
+  <p>The App is operated by an individual for personal use. It is not a commercial service and is
+  not offered to other users. Contact:
+  <a href="mailto:r.murayama1998@gmail.com">r.murayama1998@gmail.com</a>.</p>
+
+  <h2>2. Data the App accesses</h2>
+  <ul>
+    <li><strong>The operator's own account credentials</strong> — OAuth access/refresh tokens for
+    the operator's own YouTube and TikTok accounts, used solely to upload the operator's own
+    videos and to read and reply to comments on the operator's own content.</li>
+    <li><strong>Video files</strong> — video files that the operator themselves places into their
+    own cloud storage to be uploaded.</li>
+    <li><strong>Public comments</strong> — the text of comments left by viewers on the operator's
+    own videos, read only to generate an appropriate reply.</li>
+  </ul>
+  <p>The App does <strong>not</strong> collect data from any person other than the operator, does
+  not build user profiles, and does not access any account other than the operator's own.</p>
+
+  <h2>3. How data is used</h2>
+  <ul>
+    <li>Access tokens are used only to call the official platform APIs (YouTube Data API, TikTok
+    Content Posting API) to publish the operator's videos and manage replies.</li>
+    <li>Comment text is passed to an automated classification step to decide whether a standard
+    "thank you" reply, an emoji reply, or no reply is appropriate. It is not stored beyond the
+    identifiers needed to avoid replying twice.</li>
+  </ul>
+
+  <h2>4. Data storage and retention</h2>
+  <ul>
+    <li>Credentials are stored as encrypted secrets in the operator's own automation environment
+    (GitHub Actions Secrets) and are never displayed or shared.</li>
+    <li>The only persistent data the App keeps is a list of comment identifiers that have already
+    been replied to, used to prevent duplicate replies. No comment content or personal data is
+    retained.</li>
+  </ul>
+
+  <h2>5. Data sharing</h2>
+  <p>The App does not sell, rent, or share any data with third parties. Data is transmitted only to
+  the official platform APIs (Google/YouTube, TikTok) required to perform the requested actions,
+  and to an automated text-classification service used solely to categorize comment text. No data
+  is used for advertising.</p>
+
+  <h2>6. Third-party platforms</h2>
+  <p>The App interacts with third-party platforms whose own privacy policies apply to data they
+  hold:</p>
+  <ul>
+    <li>Google / YouTube — <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+    <li>TikTok — <a href="https://www.tiktok.com/legal/privacy-policy">tiktok.com/legal/privacy-policy</a></li>
+  </ul>
+
+  <h2>7. Security</h2>
+  <p>All credentials are held as encrypted secrets and all API communication uses HTTPS. Because
+  the App is single-operator and self-hosted, no third-party user accounts or passwords are ever
+  handled.</p>
+
+  <h2>8. Children's privacy</h2>
+  <p>The App is a personal tool not directed to children and does not knowingly collect any data
+  from children.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>This policy may be updated from time to time. The "Last updated" date above reflects the most
+  recent revision.</p>
+
+  <h2>10. Contact</h2>
+  <p>For any question about this policy, contact
+  <a href="mailto:r.murayama1998@gmail.com">r.murayama1998@gmail.com</a>.</p>
+
+  <nav class="links" style="margin-top:40px">
+    <a href="index.html">Home</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+  <footer>© 2026 Auto Post Tool</footer>
+</div>
+</body>
+</html>
